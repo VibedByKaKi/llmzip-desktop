@@ -1,6 +1,12 @@
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/llmzip-desktop)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/llmzip-desktop)](https://github.com/VibedByKaKi/llmzip-desktop)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/llmzip-desktop)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/llmzip-desktop?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/llmzip-desktop)
+
 # LLM Zip
 
-<img align="right" src="./screenshot.webp" alt="Screenshot of LLM Zip" width="440">
+<img align="right" src=".github/assets/screenshot.webp" alt="Screenshot of LLM Zip" width="440">
 
 A desktop app that compresses files with a language model. Drop a file on the window and it becomes a `.llmz` file. Drop an `.llmz` file and it decompresses and checks the result against a stored SHA-256.
 
@@ -36,6 +42,8 @@ The Diagram panel redraws the video's picture from your own model while a job ru
 The panel has Play and Pause, Step, Back, Restart and a speed from 0.25x to the fastest setting. The worker sends steps in batches about every 100 ms and the page queues them, so the animation can run behind the compression. "Skip to latest" jumps to the newest step. Compression does not wait for the drawing. Recording the steps costs about 20% of the speed (821 tokens took 18.0 s without and 21.4 s with), and the compressed bytes are identical.
 
 For text, the panel is open and recording by default. For files, tick "Diagram for files" under Advanced to record the first 200 tokens. A text job that ran without the panel can be drawn afterwards with "Show diagram for this text" on its row, which runs the coder again without saving anything. "Replay diagram" plays a recording from its first step, and the page keeps the recordings of the last four jobs (at most 1000 steps each). The panel announces a summary such as "token 12 of 40, 0.3 bits" to screen readers at most every 1.5 seconds. The animation plays even when the system asks for reduced motion, because the diagram is the content of the panel.
+
+[![](.github/assets/get-it-on-github.png)](https://github.com/VibedByKaKi/llmzip-desktop/releases/tag/latest)
 
 ## Download
 
